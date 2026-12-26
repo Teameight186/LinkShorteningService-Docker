@@ -4,11 +4,11 @@
 
 ## Как запустить готовый образ
 
-Для запуска я использовал Docker Desktop в режиме Linux-контейнеров. Команды для первой сборки можно выполнить в PowerShell.
+Для запуска я использовал Docker Desktop в режиме Linux-контейнеров. Команды для сборки № 2 можно выполнить в PowerShell.
 
 ```powershell
-docker pull ghcr.io/teameight186/linkshorteningservice-docker:build-1
-docker run --rm -it ghcr.io/teameight186/linkshorteningservice-docker:build-1
+docker pull ghcr.io/teameight186/linkshorteningservice-docker:build-2
+docker run --rm -it ghcr.io/teameight186/linkshorteningservice-docker:build-2
 ```
 
 Если пакет закрыт, понадобится доступ на чтение и вход через `docker login ghcr.io`.

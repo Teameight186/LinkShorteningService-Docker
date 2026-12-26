@@ -18,7 +18,7 @@ jobs:
         run: echo "IMAGE=ghcr.io/${GITHUB_REPOSITORY,,}:build-$GITHUB_RUN_NUMBER" >> "$GITHUB_ENV"
       - name: Build image
         run: |
-          docker build --tag "$IMAGE" \
+          docker build --provenance=false --tag "$IMAGE" \
             --label "org.opencontainers.image.source=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" .
       - name: Test local image
         run: bash check-container.sh "$IMAGE"
